@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "686196471846",
+    "project_id": "safemate-trip-94fd6",
+    "storage_bucket": "safemate-trip-94fd6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:686196471846:android:a65770bddc905437570ee7",
+        "android_client_info": {
+          "package_name": "com.ema.safematetrip"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIX-bISPf-6pDfmGzzzdPsanl93eus6Pg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
