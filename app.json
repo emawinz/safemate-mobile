@@ -25,6 +25,11 @@
         "android.permission.RECORD_AUDIO",
         "android.permission.ACCESS_COARSE_LOCATION",
         "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.VIBRATE",
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
         "android.permission.VIBRATE"
       ]
     },
@@ -79,6 +84,12 @@
         "projectId": "b1f41392-4afc-41f3-807f-24fe450594eb"
       }
     },
-    "owner": "emawinz"
+    "owner": "emawinz",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/b1f41392-4afc-41f3-807f-24fe450594eb"
+    }
   }
 }
